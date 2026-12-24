@@ -1,0 +1,36 @@
+/*
+ * HARD Hack yearly theme.
+ * To rebrand the site for a new year, upload the images to
+ * public/media/theme/ and set the paths in siteConfig.js.
+ * Adjust the variables below for the background and palette.
+ */
+:root {
+  /* Fonts */
+  --font-heading: 'Caveat Brush', cursive;
+  --font-body: 'Patrick Hand', cursive;
+
+  /* Palette */
+  --color-primary: #c8e69c;       /* nav links, section titles, event details */
+  --color-primary-hover: #e5ffbc; /* nav link hover */
+  --color-primary-dark: #354722;  /* text outline, buttons, link accents */
+  --color-accent: #748c4a;       /* faq border + button shadow accent */
+
+  --color-faq-bg: rgba(25, 32, 19, 0.94);
+  --color-faq-bg-hover: rgba(45, 58, 30, 0.94);
+  --color-faq-border: var(--color-accent);
+
+  --color-navbar-bg: rgba(12, 16, 10, 0.95);
+  --color-navbar-bg-mobile: rgba(12, 16, 10, 0.98);
+
+  --shadow-button: rgba(155, 190, 89, 0.4);
+  --shadow-button-hover: rgba(155, 190, 89, 0.6);
+
+  /* Outlined-text effect used on headings/labels over the background image */
+  --text-outline: -1px -1px 0 var(--color-primary-dark),
+                    1px -1px 0 var(--color-primary-dark),
+                   -1px  1px 0 var(--color-primary-dark),
+                    1px  1px 0 var(--color-primary-dark);
+
+  /* Theme images */
+  --theme-background-image: radial-gradient(ellipse at 50% 20%, #263519 0%, #10150d 42%, #080a08 85%);
+}

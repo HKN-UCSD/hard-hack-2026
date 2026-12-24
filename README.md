@@ -1,2 +1,3 @@
-# hard-hack-2026
-Hard Hack 2026 Website
+# HARD Hack website
+
+Website for HARD Hack 2027 at UC San Diego. Event details live in `src/config/siteConfig.js`, `src/data/faq.js`, `src/data/sponsors.js`, and `src/data/schedule.js`.
