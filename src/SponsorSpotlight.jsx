@@ -63,4 +63,4 @@ function SponsorSpotlight() {
 }
 
 export default SponsorSpotlight;
-export const SponsorSpotlightEnable = true;
+export const SponsorSpotlightEnable = false;

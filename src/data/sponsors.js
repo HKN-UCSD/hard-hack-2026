@@ -1,19 +1,19 @@
 // logo is a filename in public/media/logos/
 const sponsors = [
     {
-        name: "UCSD ECE Department",
+        name: "UC San Diego Jacobs School ECE Department",
         logo: "ece_logo.png",
         description: "Supporting student innovation, technical excellence, and professional development within engineering.",
     },
     {
-        name: "Digi-Key Electronics",
+        name: "DigiKey",
         logo: "digi_key_logo.png",
         description: "Empowering engineers with components, tools, and resources for rapid prototyping and learning.",
     },
     {
-        name: "Qualcomm",
-        logo: "qualcomm.png",
-        description: "Driving innovation in wireless technologies and microcontroller development supporting future engineers through education initiatives.",
+        name: "Hitec",
+        logo: null,
+        description: "Supporting hands-on hardware innovation and prototyping.",
     },
     {
         name: "Monster Energy",
