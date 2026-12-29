@@ -285,7 +285,7 @@
 .sponsor-text p {
   margin: 0;
   font-size: clamp(1.1rem, 1.8vw, 1.25rem);
-  color: black;
+  color: #eef3e8;
   line-height: 1.75;
   max-width: 680px;
 }
@@ -354,7 +354,7 @@
 }
 
 .faq-question h3 {
-  color: black;
+  color: #eef3e8;
   font-size: 1.8rem;
   margin: 0;
   font-weight: 300;
@@ -382,7 +382,7 @@
 }
 
 .faq-answer p {
-  color: black;
+  color: #eef3e8;
   font-size: 1.3rem;
   line-height: 1.6;
   margin: 0;
@@ -390,7 +390,7 @@
 }
 
 .faq-answer a {
-  color: var(--color-primary-dark);
+  color: var(--color-primary);
   text-decoration: underline;
 }
 
@@ -427,4 +427,97 @@
   .event-details {
     gap: 0.5rem;
   }
+}
+
+
+/* 2027 interim typography until the official event artwork is supplied. */
+.event-wordmark {
+  max-width: 100%;
+  color: #f4f4ed;
+  font-family: var(--font-heading), var(--font-body), sans-serif;
+  font-size: clamp(3rem, 12vw, 8rem);
+  text-align: center;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+.event-wordmark span {
+  display: block;
+  color: var(--color-primary);
+  font-size: 0.44em;
+  margin-top: 0.25em;
+  letter-spacing: 0.12em;
+}
+.nav-wordmark, .host-wordmark {
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 1.6rem;
+}
+.nav-wordmark {
+  white-space: nowrap;
+}
+.sponsor-row-text-only {
+  grid-template-columns: 1fr;
+  padding: 1.25rem 0;
+  text-align: center;
+}
+.sponsor-row-text-only .sponsor-text p {
+  margin: 0 auto;
+}
+.home-section {
+  padding-top: calc(var(--navbar-height) + 2rem);
+}
+.event-details {
+  text-align: center;
+}
+.schedule-section {
+  width: min(1050px, 100%);
+  margin: 0 auto;
+  padding: 7rem 1.25rem 4rem;
+}
+.schedule-section h1 {
+  color: var(--color-primary);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  text-align: center;
+}
+.schedule-note {
+  text-align: center;
+  font-size: 1.25rem;
+  margin: 0.5rem 0 2rem;
+}
+.schedule-days {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 1.5rem;
+}
+.schedule-day {
+  padding: 1.25rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 12px;
+  background: var(--color-faq-bg);
+}
+.schedule-day h2 {
+  color: var(--color-primary);
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+.schedule-day ul {
+  list-style: none;
+}
+.schedule-day li {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 0.75rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #394a2b;
+}
+.schedule-day li:last-child {
+  border-bottom: none;
+}
+.schedule-time {
+  color: var(--color-primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .nav-wordmark { font-size: 1.1rem; }
 }

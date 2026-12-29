@@ -4,7 +4,7 @@ import MLHBanner from "./MLHBanner.jsx";
 import siteConfig from "../config/siteConfig.js";
 import { SponsorSpotlightEnable } from "../SponsorSpotlight.jsx";
 
-function Navbar({ logoSrc = "/media/theme/logo.png" }) {
+function Navbar({ logoSrc }) {
     const [menuOpen, setMenuOpen] = useState(false)
     const [navSlideOut, setNavSlideOut] = useState(false);
     const [showBanner, setShowBanner] = useState(false);
@@ -32,7 +32,7 @@ function Navbar({ logoSrc = "/media/theme/logo.png" }) {
 
             <nav className="navbar">
                 <div className="navbar-logo">
-                    <img src={logoSrc} alt="Hard Hack Logo" />
+                    <Link className="nav-wordmark" to="/" onClick={() => setMenuOpen(false)}>{logoSrc ? <img src={logoSrc} alt="HARD Hack" /> : "HARD HACK"}</Link>
                 </div>
 
                 <button

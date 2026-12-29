@@ -1,0 +1,89 @@
+/* The full-page texture matches the charcoal grain of the 2027 banner. */
+.App {
+    isolation: isolate;
+}
+
+.App::before {
+    background-color: #151515;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.035)),
+        url('/media/theme/background-2027.webp');
+    background-position: center, center;
+    background-size: cover, max(100vw, 1550px) auto;
+    background-repeat: no-repeat, repeat;
+}
+
+/* Use the actual biohazard artwork inside the banner, not an added symbol. */
+.App::after {
+    content: none;
+}
+
+.navbar {
+    background: rgba(12, 12, 12, 0.90);
+}
+
+.home-section .home-content {
+    gap: clamp(1.25rem, 3vh, 2.5rem);
+}
+
+/* Preserve the entire original banner, including its muted olive illustration,
+   lettering, distressed details, and host logos. Feather only the outer edges. */
+.home-content .hero-artwork {
+    width: min(90%, 900px);
+    margin: 0 auto;
+    mix-blend-mode: normal;
+}
+
+.home-content .hero-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: none;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent, black 4%, black 96%, transparent),
+        linear-gradient(to bottom, transparent, black 5%, black 95%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent, black 4%, black 96%, transparent),
+        linear-gradient(to bottom, transparent, black 5%, black 95%, transparent);
+    mask-composite: intersect;
+}
+
+.navbar-logo .nav-wordmark img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 4px;
+}
+
+.home-content .event-details {
+    max-width: 100%;
+    padding: 0 0.75rem;
+}
+
+.home-content .signup-button {
+    background: #41532a;
+    box-shadow: 0 4px 18px rgba(148, 183, 95, 0.22);
+}
+
+.home-content .signup-button:hover {
+    background: #536a35;
+    box-shadow: 0 6px 24px rgba(148, 183, 95, 0.36);
+}
+
+@media (max-width: 768px) {
+    .home-content .hero-artwork {
+        width: 100%;
+    }
+
+    .navbar-logo .nav-wordmark img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .navbar-links {
+        background: rgba(12, 12, 12, 0.96);
+    }
+}

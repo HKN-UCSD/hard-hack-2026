@@ -7,6 +7,8 @@
 }
 
 body {
+  color: #eef3e8;
+  background: #080a08;
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

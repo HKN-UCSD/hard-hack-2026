@@ -19,7 +19,7 @@ const faq = [
         ],
     },
     {
-        question: "What is the schedule for HardHack like?",
+        question: "What is the schedule for HARD Hack?",
         answer: ["The latest schedule can be found ", { text: "here", href: siteConfig.scheduleUrl }],
     },
     {
@@ -32,11 +32,11 @@ const faq = [
     },
     {
         question: "Is it free?",
-        answer: "Yes! There is no cost to participate in the event, all costs are covered by the ECE department and Associated Students UCSD. The only perceived cost to participants is the time and effort you put into your project and networking during the event.",
+        answer: "HARD Hack is free for UC San Diego students. Registration details for non-UCSD participants will be confirmed prior to the event.",
     },
     {
         question: "In-person, hybrid, or virtual?",
-        answer: "Hard hack will be in-person.",
+        answer: "HARD Hack 2027 is in person only.",
     },
     {
         question: "What do I bring?",
@@ -48,11 +48,11 @@ const faq = [
     },
     {
         question: "Do I need a team?",
-        answer: "Teams are up to 4 people, so feel free to work by yourself, in a pair, or with a full team of 4! However, it is recommended to form a team of 4 just because it's you and 3 other people working on one project versus just yourself.",
+        answer: "Teams consist of four people. If you register with fewer than four members, we will match you with other participants to help form a full team.",
     },
     {
         question: "What are the themes/tracks?",
-        answer: "Make sure to follow our Instagram account before Week 3 of Winter quarter, we will be doing a theme and track reveal leading up to the event!!",
+        answer: ["Follow ", { text: "@hardhackucsd", href: "https://www.instagram.com/hardhackucsd/" }, " on Instagram for theme and track reveals."],
     },
     {
         question: "Where is it?",
@@ -64,7 +64,7 @@ const faq = [
     },
     {
         question: "Will it be held overnight?",
-        answer: "Yes, this year we have secured overnight security, so the event will be held overnight. Participants are welcome to stay throughout the night to work on their projects!",
+        answer: "Yes, the event spans January 23–24, and hacking continues overnight.",
     },
     {
         question: "How to be a mentor or judge?",

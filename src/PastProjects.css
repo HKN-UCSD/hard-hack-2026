@@ -44,7 +44,7 @@
 .project-text p {
   font-size: 1.3rem;
   line-height: 1.7;
-  color: black;
+  color: #eef3e8;
 }
 
 @media (max-width: 768px) {
