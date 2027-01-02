@@ -12,7 +12,7 @@ const sponsors = [
     },
     {
         name: "Hitec",
-        logo: null,
+        logo: "hitec_logo.png",
         description: "Supporting hands-on hardware innovation and prototyping.",
     },
     {
